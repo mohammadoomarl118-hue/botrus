@@ -1,0 +1,87 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "سماعات بلوتوث فاخرة",
+      "price": 599,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
+      "rating": 4.5,
+      "reviews": 24,
+      "description": "سماعات لاسلكية بتقنية نويز كانسلينج متقدمة",
+      "category": "أجهزة صوتية"
+    },
+    {
+      "id": "2",
+      "name": "ساعة ذكية برو",
+      "price": 1299,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop",
+      "rating": 4.8,
+      "reviews": 42,
+      "description": "ساعة ذكية بشاشة AMOLED",
+      "category": "الساعات الذكية"
+    },
+    {
+      "id": "3",
+      "name": "sony camera 4k",
+      "price": 2499,
+      "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=500&h=500&fit=crop",
+      "rating": 4.7,
+      "reviews": 18,
+      "description": "كاميرا 4K من sony",
+      "category": "كاميرات"
+    },
+    {
+      "id": "4",
+      "name": "gaming laptop hp",
+      "price": 3999,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2gT4d_BESPN1gr2jCzj3S0PpU_bqYeleDLYwgIoQpcQ&s=10",
+      "rating": 4.6,
+      "reviews": 36,
+      "description": "لاب توب قوي للألعاب",
+      "category": "أجهزة الكمبيوتر"
+    },
+    {
+      "id": "5",
+      "name": "ipad Pro",
+      "price": 1899,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE0GF65AT2Bdx7NWXWa-5P30ajIZFRVl-fBi_EC2BTmg&s=10",
+      "rating": 4.4,
+      "reviews": 28,
+      "description": "ipad pro 2022 12.9 inch 1tb",
+      "category": "التابليتات"
+    },
+    {
+      "id": "6",
+      "name": "logitech mouse",
+      "price": 299,
+      "image": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=500&h=500&fit=crop",
+      "rating": 4.3,
+      "reviews": 15,
+      "description": "logitech mouse wireless mouse",
+      "category": "الملحقات"
+    },
+    {
+      "name": "pc",
+      "price": 7000,
+      "category": "اجهزة الكمبيوتر",
+      "description": "computers 16 لgb ram 1tb ssd i5 12400f rtx5060 12gb",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeYv13s_ghyDJ2O1vDPAYS_5CaWrTeMV974NQOt-kELQ&s",
+      "rating": 5,
+      "reviews": 0,
+      "id": "7"
+    },
+    {
+      "name": "Air pods 4",
+      "price": 1700,
+      "category": "سماعات",
+      "description": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvakjGzkD3jRMVLDmBI8KpCzyeQBDMQwuPi0DGqSasWA&s=10",
+      "rating": 5,
+      "reviews": 0,
+      "id": "8"
+    }
+  ],
+  "cart": [],
+  "ratings": {},
+  "$schema": "./node_modules/json-server/schema.json"
+}
